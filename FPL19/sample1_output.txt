@@ -1,0 +1,5 @@
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Elements at odd indices: [20 40]
+Array after adding 5: [15 25 35 45 55]

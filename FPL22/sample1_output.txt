@@ -1,0 +1,3 @@
+Total Sales: 750.00
+Highest Sales Label: April
+Charts saved successfully

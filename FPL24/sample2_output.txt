@@ -1,0 +1,7 @@
+Total Revenue: 59.00
+Top Product: Pen
+Product Revenue: 20.00
+Category-wise Revenue:
+Education: 15.00
+Stationery: 44.00
+Files saved successfully

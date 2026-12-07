@@ -1,0 +1,7 @@
+6
+Fruit 10
+Fruit NA
+Fruit 20
+Dairy 30
+Dairy NA
+Dairy 40

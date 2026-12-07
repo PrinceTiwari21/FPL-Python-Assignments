@@ -1,0 +1,5 @@
+Missing Values Filled: 2
+Category Averages:
+Books: 100.00
+Food: 30.00
+File saved: cleaned_data.csv

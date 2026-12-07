@@ -1,0 +1,3 @@
+Total Sales: 652.00
+Highest Sales Label: South
+Charts saved successfully

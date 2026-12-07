@@ -1,0 +1,5 @@
+Missing Values Filled: 2
+Category Averages:
+Dairy: 35.00
+Fruit: 15.00
+File saved: cleaned_data.csv

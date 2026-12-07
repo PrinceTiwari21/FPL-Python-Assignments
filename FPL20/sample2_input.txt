@@ -1,0 +1,4 @@
+3
+Aman 45 90
+Riya 55 70
+Karan 50 60

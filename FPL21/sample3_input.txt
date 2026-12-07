@@ -1,0 +1,6 @@
+5
+Books 100
+Books NA
+Food 20
+Food 40
+Food NA

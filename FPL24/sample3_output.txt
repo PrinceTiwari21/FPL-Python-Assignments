@@ -1,0 +1,6 @@
+Total Revenue: 33.00
+Top Product: Apple
+Product Revenue: 10.00
+Category-wise Revenue:
+Fruit: 33.00
+Files saved successfully

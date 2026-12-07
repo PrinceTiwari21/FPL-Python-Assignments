@@ -1,0 +1,3 @@
+Total Sales: 500.00
+Highest Sales Label: B
+Charts saved successfully
